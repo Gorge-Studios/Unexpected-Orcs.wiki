@@ -15,3 +15,13 @@ Dungeons are a lot more structured, there will be a few different dungeon types,
 
 # Monsters
 There'll be a few types of monsters, mostly just different types of shots and damage etc. Loot drops will be random and items based on the difficulty.
+
+# Items
+I reckon just a couple of main item types: Weapon, Ability, Armour and Potions. Weapon and Armour are self explanatory. The Ability will be based on the players class (if we go with classes) other wise there'll be a range of abilities to choose from (maybe like 3?), they require MP to use. Potions can be used for HP/MP boosts as well as permanent stat increase (until a stat is maxed). Weapons, Abilities and Armour will be equip-able and give bonuses. Weapons will have an accuracy.
+
+# Stats
+Base player stats: Attack, Speed, Vitality, Wisdom. Attack gives extra damage, speed is movement speed. Vitality is HP regen speed and Wisdom MP regen speed.
+
+Weapon stats: accuracy and firerate (as well as damage)
+
+Armour: gives defence
