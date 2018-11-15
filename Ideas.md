@@ -29,7 +29,7 @@ Armour: gives defence
 ### Stat increases
 Each mob is given a "primary stat" (for example a speedy mob would have speed as its primary stat) as well as a tier. When it is killed by the player, the player's stat that corresponds to the primary stat will increase. The increase is dependant on the number of mobs they've killed of that tier before. This means that killing easy mobs will give diminishing returns after lots of kills.
 
-formula something like: -m*e^(-r*x) + m
+formula something like: y = -m*e^(-r*x) + m
 
 where:
 * m is maxValue (y approaches m as x approaches infinity)
