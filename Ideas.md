@@ -17,7 +17,7 @@ Dungeons are a lot more structured, there will be a few different dungeon types,
 There'll be a few types of monsters, mostly just different types of shots and damage etc. Loot drops will be random and items based on the difficulty.
 
 # Items
-I reckon just a couple of main item types: Weapon, Ability, Armour and Potions. Weapon and Armour are self explanatory. The Ability will be based on the players class (if we go with classes) other wise there'll be a range of abilities to choose from (maybe like 3?), they require MP to use. Potions can be used for HP/MP boosts as well as permanent stat increase (until a stat is maxed). Weapons, Abilities and Armour will be equip-able and give bonuses. Weapons will have an accuracy.
+I reckon just a couple of main item types: Weapon, Ability, Armour and Potions. Weapon and Armour are self explanatory. The Ability will be based on the players class (if we go with classes) other wise there'll be a range of abilities to choose from (maybe like 3?), they require MP to use. Potions can be used for HP/MP boosts. Weapons, Abilities and Armour will be equip-able and give bonuses. Weapons will have an accuracy.
 
 # Stats
 Base player stats: Attack, Speed, Vitality, Wisdom. Attack gives extra damage, speed is movement speed. Vitality is HP regen speed and Wisdom MP regen speed.
@@ -25,3 +25,6 @@ Base player stats: Attack, Speed, Vitality, Wisdom. Attack gives extra damage, s
 Weapon stats: accuracy and firerate (as well as damage)
 
 Armour: gives defence
+
+##Stat increases
+Each mob is given a "primary stat" (for example a speedy mob would have speed as its primary stat) as well as a tier. When it is killed by the player, the player's stat that corresponds to the primary stat will increase. The increase is dependant on the number of mobs they've killed of that tier before. This means that killing easy mobs will give diminishing returns after lots of kills.
