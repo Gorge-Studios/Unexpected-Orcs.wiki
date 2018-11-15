@@ -26,5 +26,5 @@ Weapon stats: accuracy and firerate (as well as damage)
 
 Armour: gives defence
 
-## Stat increases
+#### Stat increases
 Each mob is given a "primary stat" (for example a speedy mob would have speed as its primary stat) as well as a tier. When it is killed by the player, the player's stat that corresponds to the primary stat will increase. The increase is dependant on the number of mobs they've killed of that tier before. This means that killing easy mobs will give diminishing returns after lots of kills.
